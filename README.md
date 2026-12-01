@@ -27,12 +27,12 @@ Excel-for-Data-Analyst/
 
 ## 📌 Chi tiết từng phần
 
-### 1. [01-Adventure-Works-Inventory](./01-Adventure-Works-Inventory)
+### [01-Adventure-Works-Inventory](./01-Adventure-Works-Inventory)
 - **File:** `Adventure-Works-Inventory1(Raw data).xlsx`
 - **Nội dung:** Dữ liệu tồn kho thô (Raw Data) của hệ thống bán xe đạp & phụ kiện (*Frames, Tyres, Brake System, Gear Components, Saddles*) gồm các trường: `Category`, `Date Entered`, `Product Name`, `Supplier`, `Unit Price`, `Units In Stock`, `Units On Order`, `Reorder Level`, `Discontinued`.
 - **Kỹ năng:** Làm sạch dữ liệu (Data Cleaning), xử lý bản ghi trùng lặp, chuẩn hóa định dạng và tính toán tổng hợp tồn kho.
 
-### 2. [02-Pivot-Tables-and-LAcier-Case-Study](./02-Pivot-Tables-and-LAcier-Case-Study)
+### [02-Pivot-Tables-and-LAcier-Case-Study](./02-Pivot-Tables-and-LAcier-Case-Study)
 - **File:** `Analyze-Data-in-Excel-Using-Pivot-Tables_with_Pivot_Tasks_LeTanVi.xlsx`
 - **Nội dung gồm 2 phần:**
   1. **Practice Tasks – Analyzing Data Using Pivot Tables (10 bài tập trên Dataset_1 & Dataset_2):**
@@ -44,11 +44,11 @@ Excel-for-Data-Analyst/
      - Phân tích dữ liệu `Sessions`, `Conversions`, `Conversion Rate` theo `Day of Week` và `Hour` (`09:00`, `12:00`, `18:00`, `21:00`).
      - **Insight & Đề xuất:** Đề xuất chuyển dịch ngân sách quảng cáo sang khung giờ **18:00–21:00**, đặc biệt từ **Thứ Sáu đến Chủ Nhật** (trong đó Chủ Nhật 18:00 đạt 3,200 sessions, 384 conversions, CR = 12%; Chủ Nhật 21:00 đạt CR cao nhất = 13%), đồng thời cắt giảm ở khung giờ 09:00–12:00 (đặc biệt Thứ Tư–Thứ Sáu chỉ đạt CR ~2%).
 
-### 3. [03-Excel-Macros-VBA](./03-Excel-Macros-VBA)
+### [03-Excel-Macros-VBA](./03-Excel-Macros-VBA)
 - **File:** `Data_Macro_LeTanVii.xlsm`
 - **Nội dung:** Workbook hỗ trợ Macro (`.xlsm`) thực hành tự động hóa thao tác lặp lại trong Excel bằng Macro / VBA để tăng tốc độ xử lý và chuẩn hóa báo cáo dữ liệu.
 
-### 4. [04-Case-Study-Coffee-House](./04-Case-Study-Coffee-House)
+### [04-Case-Study-Coffee-House](./04-Case-Study-Coffee-House)
 - **File:** `LeTanVi_NopBai_BaiTapBuoi2CaseStudy.docx`
 - **Nội dung:** Case Study **Coffee House – Tìm hiểu nguyên nhân doanh thu suy giảm 12% tại chuỗi 12 cửa hàng TP.HCM**:
   - Xác định mục tiêu dự án & các bên liên quan (*Quản lý khu vực, Quản lý chi nhánh, Nhân viên*) cùng bộ câu hỏi khai thác thông tin.
