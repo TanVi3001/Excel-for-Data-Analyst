@@ -1,6 +1,6 @@
 # Excel for Data Analyst 📊
 
-Tổng hợp các bài tập thực hành, chuẩn hóa dữ liệu, Pivot Table, Macro/VBA và Case Study phân tích kinh doanh bằng **Microsoft Excel** trong lộ trình học **Data Analyst (VTI Academy - DASH 2609 HCM)**.
+Tổng hợp các bài tập thực hành, chuẩn hóa dữ liệu, Pivot Table, Macro/VBA và Case Study phân tích kinh doanh bằng **Microsoft Excel**.
 
 - **Tác giả:** Lê Tấn Vĩ
 - **GitHub:** [@TanVi3001](https://github.com/TanVi3001)
